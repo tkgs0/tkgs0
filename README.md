@@ -15,14 +15,15 @@
   </picture>
 </p>
 
-### <div align="center">📊 Github Stats</div>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tkgs0&show_icons=true&hide_border=true"  alt="月ヶ瀬's GitHub stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tkgs0&layout=compact&hide_border=true"  alt="月ヶ瀬's top langs"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=107618388&image_size=auto&color_scheme=dark"
+      width="771" height="auto">
+    <img alt="Dashboard stats"
+      src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=107618388&image_size=auto&color_scheme=light"
+      width="771" height="auto">
+  </picture>
 </p>
 
 <p align="center">
