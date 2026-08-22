@@ -4,16 +4,10 @@
 
 ## <div align="center">Here is ✨ **月ヶ瀬** ✨</div> 
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://github-profile-trophy.vercel.app/?username=tkgs0&title=Stars,Followers,PullRequest,Commits,Repositories,Issues&no-frame=true&column=3&margin-w=10&margin-h=10&theme=onedark"
-      width="350" height="auto">
-    <img alt="GitHub Profile Trophy"
-      src="https://github-profile-trophy.vercel.app/?username=tkgs0&title=Stars,Followers,PullRequest,Commits,Repositories,Issues&no-frame=true&column=3&margin-w=10&margin-h=10"
-      width="350" height="auto">
-  </picture>
-</p>
+<div align="center">
+  <img width="300px" src="https://count.getloli.com/get/@tkgs0?theme=gelbooru"></img>
+  <!-- ![:Augenestern-creator](https://count.getloli.com/get/@:tkgs0?theme=gelbooru) -->
+</div>
 
 <p align="center">
   <picture>
